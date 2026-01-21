@@ -1,0 +1,6 @@
+ID;name;description;department;isActive
+5bea7bc9-52a5-4ef9-bfbb-b2463b64332a;IT Equipment;Hardware and software purchases for technology infrastructure;Information Technology;true
+89d0cd2d-bdcc-4315-ab9a-a9b3f04907ea;Marketing & Advertising;Marketing campaigns, advertising, and promotional activities;Marketing;true
+42f8aa27-58c8-4dbc-a8e6-0053effd4abb;Travel & Expenses;Business travel, accommodation, and related expenses;Human Resources;true
+7cab4635-92c8-4f3c-98ab-cf2d7ac6c4b0;Office Supplies;General office supplies, stationery, and consumables;Administration;true
+b4e4c257-1f39-4cde-af64-56a5c7f4a91d;Training & Development;Employee training programs and professional development;Human Resources;true

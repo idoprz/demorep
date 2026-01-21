@@ -1,0 +1,6 @@
+ID;budgetName;fiscalYear;targetAmount;Currency_code;spentAmount;status;startDate;endDate;owner;approvedBy;category_ID
+f508728c-7e9e-4a66-aab5-1f1f41f2b5a9;Q1 IT Infrastructure Upgrade;2024;150000;USD;125000;At Risk;2024-01-01;2024-03-31;John Smith;Sarah Johnson;5bea7bc9-52a5-4ef9-bfbb-b2463b64332a
+bb79dcaa-956e-43f6-8743-9aead21b719b;Annual Marketing Campaign;2024;200000;USD;85000;Within Budget;2024-01-01;2024-12-31;Emily Davis;Michael Brown;89d0cd2d-bdcc-4315-ab9a-a9b3f04907ea
+ec3c3a13-85f9-4e71-99e6-aa6451ea141f;Executive Travel Budget;2024;75000;USD;45000;Within Budget;2024-01-01;2024-12-31;Robert Wilson;Lisa Anderson;42f8aa27-58c8-4dbc-a8e6-0053effd4abb
+27720db1-49e8-4ac6-a013-b9310bf2c4dc;Office Renovation Supplies;2024;50000;USD;52000;Over Budget;2024-02-01;2024-04-30;Maria Garcia;David Thompson;7cab4635-92c8-4f3c-98ab-cf2d7ac6c4b0
+de707b3b-2937-4f58-bd5f-22b9ae6b29c0;Leadership Development Program;2024;100000;USD;25000;Within Budget;2024-03-01;2024-11-30;James Miller;Jennifer White;b4e4c257-1f39-4cde-af64-56a5c7f4a91d

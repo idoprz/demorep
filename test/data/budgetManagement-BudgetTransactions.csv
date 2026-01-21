@@ -1,0 +1,6 @@
+ID;transactionDate;description;amount;Currency_code;transactionType;vendor;reference;approvedBy;budget_ID
+d38a72a1-1035-4570-9c64-37f028f16908;2024-01-15;Server hardware procurement;45000;USD;Expense;Dell Technologies;INV-2024-001;Sarah Johnson;f508728c-7e9e-4a66-aab5-1f1f41f2b5a9
+2275f4fd-8055-4f5d-9e83-479be358b7c3;2024-01-20;Software licenses for development team;35000;USD;Expense;Microsoft Corporation;INV-2024-002;Sarah Johnson;f508728c-7e9e-4a66-aab5-1f1f41f2b5a9
+17071b8d-b031-40b9-8d2f-fa119865240f;2024-02-01;Digital advertising campaign launch;25000;USD;Expense;Google Ads;INV-2024-003;Michael Brown;bb79dcaa-956e-43f6-8743-9aead21b719b
+7f3ff920-372a-4d17-85fa-74107375cdf4;2024-02-15;Trade show participation;15000;USD;Expense;ExpoMax Events;INV-2024-004;Lisa Anderson;ec3c3a13-85f9-4e71-99e6-aa6451ea141f
+a2cf0755-7ca6-4cc1-a6de-1d578f86be10;2024-03-01;Leadership training workshop;12000;USD;Expense;Executive Training Institute;INV-2024-005;Jennifer White;de707b3b-2937-4f58-bd5f-22b9ae6b29c0
